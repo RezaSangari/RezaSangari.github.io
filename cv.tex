@@ -1,0 +1,44 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.65in]{geometry}
+\usepackage{enumitem,hyperref,titlesec}
+\hypersetup{colorlinks=true,urlcolor=blue}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{8pt}{4pt}
+\setlist[itemize]{leftmargin=*,itemsep=1pt,topsep=2pt}
+\pagestyle{empty}
+\begin{document}
+{\LARGE\bfseries Reza Sangari Abiz}\\
+ML Engineer \textbar{} Scientific Machine Learning \textbar{} PINNs \textbar{} Nonlinear PDEs \textbar{} Hybrid Metaheuristics\\
+Qaen, Iran \textbar{} \href{mailto:sangariabizreza@gmail.com}{sangariabizreza@gmail.com} \textbar{} \href{https://rezasangari.github.io/}{rezasangari.github.io} \textbar{} \href{https://github.com/RezaSangari}{github.com/RezaSangari} \textbar{} \href{https://www.linkedin.com/in/reza-sangari-abiz/}{LinkedIn}
+\section*{Profile}
+MSc in Computer Science --- Soft Computing \& Artificial Intelligence, Damghan University (2026). Research on hybrid metaheuristic optimization, B-spline collocation for nonlinear PDEs, and physics-informed neural networks, with emphasis on reproducible benchmarking and reporting negative results.
+\section*{Research and Publications}
+\begin{itemize}
+\item \textbf{A Hybrid Moth-Flame and Butterfly Optimization Algorithm for Solving Nonlinear Partial Differential Equations.} Pourgholi, Rahmani, Foadian, Sangari Abiz. \textit{Journal of Mathematical Research}, submitted Oct 2026, manuscript MMR-2607-1000. Thesis work; not yet published.
+\item \textbf{Artificial Intelligence and Machine Learning in Nanotechnology: A Selective Critical Review.} Sangari Abiz, Salehi Siuki. Poster presented at NCWNN7, 16--17 Dec 2026, icnn2026-00630036.
+\item \textbf{Diagnosing Fitness-Selection Reliability in Metaheuristic Optimization of Physics-Informed Neural Networks for Stiff Reaction--Diffusion Systems.} Sangari Abiz (single author). In preparation for MedLife 2027; not submitted.
+\end{itemize}
+\section*{Thesis and Benchmark Evidence}
+\textbf{MSc thesis (Oct 2026, grade: Excellent):} hybrid Moth-Flame Optimization and Butterfly Optimization Algorithm with cubic B-spline collocation for nonlinear PDEs (heat, Burgers, nonlinear diffusion), supervised by Rahmani and Pourgholi, advisor Foadian. Thesis experiments used 30 runs; reported success rates were 86.7\% (hybrid) vs 53.3\% and 43.3\% for the single algorithms at $N=50$, $HR=0.5$.
+
+\textbf{Reproducibility caveat:} a later public-code benchmark did \textbf{not} reproduce thesis hybrid superiority. On Burgers (10 runs/algorithm, 2,000-evaluation budget), mean RMSE was MFO 0.582, BOA 0.608, Hybrid 0.595. Thesis RMSE/Wilcoxon claims should therefore be read as thesis-reported results, not independently reproduced findings. Code and benchmark: \href{https://github.com/RezaSangari/MFO-BOA-PDE-Solver}{MFO-BOA-PDE-Solver}.
+\section*{Experience}
+\begin{itemize}
+\item \textbf{Independent Researcher} (Nov 2026--present): PINN fitness-selection reliability; reproducible SciML benchmarking.
+\item \textbf{Graduate Researcher, Damghan University} (Oct 2024--Oct 2026): MFO--BOA PDE solver, B-spline collocation, statistical comparison over repeated runs.
+\item \textbf{Teaching Assistant, Damghan University} (Sep 2024--Jan 2025).
+\item \textbf{Peer reviewer} (Dec 2026--present), as listed on LinkedIn.
+\end{itemize}
+\section*{Education}
+\begin{itemize}
+\item MSc Computer Science --- Soft Computing \& AI, Damghan University, 2026. Thesis defended Oct 2026, Excellent.
+\item BSc Computer Science, Birjand University of Technology, 2019--2023.
+\end{itemize}
+\section*{Skills}
+Python, PyTorch, NumPy, SciPy, pandas, Matplotlib, scikit-learn; PINNs, nonlinear PDEs, B-spline collocation, metaheuristics (MFO, BOA), statistical testing, reproducible benchmarking, Git/GitHub, LaTeX.
+\section*{Selected Certificates}
+Hugging Face AI Agents Excellence; Harvard CS50's Introduction to Artificial Intelligence with Python; DataCamp Introduction to Deep Learning in PyTorch; Kaggle Machine Learning Explainability; Kaggle Intermediate Machine Learning.
+\section*{Languages}
+Persian (native), English (professional working proficiency).
+\vspace{6pt}\small Last updated: January 2027. Manuscript statuses are stated exactly: submitted is not published; in preparation is not submitted.
+\end{document}
