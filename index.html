@@ -569,8 +569,8 @@
   <section id="about" aria-labelledby="about-h">
     <h2 id="about-h"><span class="num" aria-hidden="true">01</span>About</h2>
     <p class="now-prev"><strong>Now:</strong> Independent Researcher (Nov 2026 – Present)<br><strong>Previously:</strong> M.Sc., Damghan University (2026)</p>
-    <p>I am an ML Engineer working on soft computing and scientific machine learning. I completed my M.Sc. in Soft Computing and Artificial Intelligence at Damghan University in 2026 (Excellent, GPA 17.49/20), following a B.Sc. in Computer Science at Birjand University of Technology (2019–2023).</p>
-    <p>My work combines hybrid metaheuristic optimization (MFO–BOA) with B-spline collocation for nonlinear PDEs, and physics-informed neural networks for stiff reaction–diffusion systems. I also work on Persian lip-reading. I am an independent researcher and a member of IAENG (#588946).</p>
+    <p>I am an ML Engineer working on soft computing and scientific machine learning. I completed my M.Sc. in Soft Computing and Artificial Intelligence at Damghan University in 2026, following a B.Sc. in Computer Science at Birjand University of Technology (2019–2023).</p>
+    <p>My work combines hybrid metaheuristic optimization (MFO–BOA) with B-spline collocation for nonlinear PDEs, and physics-informed neural networks for stiff reaction–diffusion systems.  I am an independent researcher and a member of IAENG (#588946).</p>
 
     <div class="meta-block">
       <h3>Recent updates</h3>
@@ -585,7 +585,7 @@
         </li>
         <li>
           <span class="meta-date">Oct 2026</span>
-          <span class="meta-detail">Review paper on AI &amp; ML in Nanotechnology submitted to <a href="https://icnn2026.ir/">NCWNN7</a> for oral presentation — decision pending.</span>
+          <span class="meta-detail">Conference poster on AI &amp; ML in Nanotechnology submitted to <a href="https://icnn2026.ir/">NCWNN7</a> for oral presentation — decision pending.</span>
         </li>
         <li>
           <span class="meta-date">Target 14 Feb 2027</span>
@@ -603,7 +603,7 @@
         </li>
         <li>
           <span class="meta-date">2026</span>
-          <span class="meta-detail">M.Sc. in Soft Computing &amp; AI, Damghan University (Excellent, GPA 17.49/20)</span>
+          <span class="meta-detail">M.Sc. in Soft Computing &amp; AI, Damghan University</span>
         </li>
         <li>
           <span class="meta-date">Nov 2026 – Present</span>
@@ -629,7 +629,7 @@
       <div>
         <h3>Numerical methods for PDEs</h3>
         <p>B-spline collocation for nonlinear partial differential equations, benchmarked against classical finite-difference and finite-element methods.</p>
-        <p class="small muted">Outputs: <a href="#projects">Thesis benchmarks</a> (Burgers mean RMSE 2.8&times;10<sup>−4</sup>) · <a href="#publications">Collocation study</a></p>
+        <p class="small muted">Outputs: <a href="#projects">Current benchmark</a> (Burgers mean RMSE hybrid 0.595 vs MFO 0.582 vs BOA 0.608; 10 runs, 2,000-evaluation budget) · <a href="#publications">Collocation study</a></p>
       </div>
     </div>
   </section>
@@ -641,15 +641,15 @@
       <h3 class="pub-group-title">Submitted</h3>
       <ol class="pubs" role="list">
         <li>
-          <span class="pub-title">A Hybrid Metaheuristic Algorithm (MFO–BOA) for Numerical Solution of Nonlinear Partial Differential Equations with Engineering Applications</span>
+          <span class="pub-title">A Hybrid Moth-Flame and Butterfly Optimization Algorithm for Solving Nonlinear Partial Differential Equations</span>
           <span class="badge submitted">Submitted · Oct 2026 · MMR-2607-1000</span>
           <p class="pub-meta">Dr. Reza Pourgholi, Dr. Sajjad Rahmani, Dr. Saedeh Foadian, <strong>Reza Sangari Abiz</strong> · <span class="pub-venue">Journal of Mathematical Research</span> · <a href="https://github.com/RezaSangari/MFO-BOA-PDE-Solver" aria-label="Code for the MFO–BOA paper">Code</a></p>
           <p class="pub-desc">M.Sc. thesis work: a hybrid MFO–BOA solver with B-spline collocation for nonlinear PDEs, benchmarked against classical methods.</p>
         </li>
         <li>
-          <span class="pub-title">Artificial Intelligence and Machine Learning in Nanotechnology: A Selective Critical Narrative Review with Evidence-Type Stratification</span>
-          <span class="badge submitted">Submitted · Oct 2026 · Decision pending</span>
-          <span class="badge oral">Oral presentation · NCWNN7 · icnn2026-00630036</span>
+          <span class="pub-title">Artificial Intelligence and Machine Learning in Nanotechnology: A Selective Critical Review</span>
+          <span class="badge submitted">Conference poster · Presented Dec 16–17, 2026</span>
+          <span class="badge oral">Poster presentation · NCWNN7 · icnn2026-00630036</span>
           <p class="pub-meta"><strong>Reza Sangari Abiz</strong>, Pooria Salehi Siuki · <span class="pub-venue">NCWNN7 conference</span> · <a href="https://icnn2026.ir/" aria-label="NCWNN7 conference website">Conference website</a></p>
           <p class="pub-desc">Selective critical review of AI and machine learning in nanotechnology, organised by type of evidence.</p>
         </li>
@@ -676,11 +676,8 @@
       <p class="kind">Open-source software</p>
       <h3>MFO–BOA–PDE–Solver</h3>
       <p>Hybrid Moth-Flame Optimization (MFO) + Butterfly Optimization Algorithm (BOA) with B-spline collocation for nonlinear PDEs. M.Sc. thesis implementation, Damghan University (2026).</p>
-      <p class="small">Thesis benchmarks (30 runs, mean RMSE): heat equation 3.2&times;10<sup>−5</sup>; Burgers&rsquo; equation 2.8&times;10<sup>−4</sup> — about 62% lower than MFO and 69% lower than BOA; diffusion equation 3.9&times;10<sup>−4</sup> (M.Sc. thesis; baselines in the <a href="https://github.com/RezaSangari/MFO-BOA-PDE-Solver">repository README</a>).</p>
-      <figure>
-        <img src="images/rmse-burgers.png" alt="Bar chart: mean RMSE on Burgers' equation over 30 independent runs — Hybrid MFO–BOA 2.8e-04, standalone MFO 7.3e-04, standalone BOA 9.1e-04" width="1350" height="780" loading="lazy">
-        <figcaption>Burgers&rsquo; equation — mean RMSE over 30 independent runs (M.Sc. thesis, Table 3-2).</figcaption>
-      </figure>
+      <p class="small">Current public-code benchmark (Burgers, 10 runs per algorithm, 2,000-evaluation budget, same seeds): mean RMSE MFO 0.582, BOA 0.608, hybrid MFO-BOA 0.595 — the hybrid is not the best at this budget and does not reproduce the thesis-reported error; diffusion equation 3.9&times;10<sup>−4</sup> (M.Sc. thesis; baselines in the <a href="https://github.com/RezaSangari/MFO-BOA-PDE-Solver">repository README</a>).</p>
+       
       <p class="small">Companion paper: MFO–BOA article, Submitted Oct 2026 (<a href="#publications">see Publications</a>).</p>
       <p class="card-links">
         <a href="https://github.com/RezaSangari/MFO-BOA-PDE-Solver">GitHub repository</a>
@@ -692,24 +689,14 @@
       </ul>
     </article>
 
-    <article class="card">
-      <p class="kind">Work in progress — dataset + model</p>
-      <h3>Persian Lip-Reading (LRW-Persian)</h3>
-      <p>Persian visual speech recognition evaluated on the LRW-Persian benchmark. Developing deep neural architectures for word-level Persian lip-reading alongside a public dataset release.</p>
-      <p class="small">Best run achieves 35.31% TEST Top-1 accuracy (compared to the reference paper&rsquo;s 41.09% on its own test split); run 8 completed at 34.80% TEST Top-1 and its session cannot be resumed — a new run must start from epoch 0 once GPU compute is available.</p>
-      <p class="small">Companion dataset: Public release on Hugging Face; model code in preparation.</p>
-      <p class="card-links">
-        <a href="https://huggingface.co/datasets/reza-sangari/lrw-persian-full">Hugging Face dataset &mdash; 414,278 reported clips (unverified; see dataset card)</a>
-        <span class="muted small">Code repository in preparation</span>
-      </p>
-    </article>
+     
   </section>
 
   <section id="education" aria-labelledby="edu-h">
     <h2 id="edu-h"><span class="num" aria-hidden="true">05</span>Education</h2>
     <div class="edu">
       <h3>M.Sc. in Soft Computing &amp; Artificial Intelligence</h3>
-      <p class="where">Damghan University · 2026 · GPA 17.49/20, Excellent</p>
+      <p class="where">Damghan University · 2026 </p>
       <p class="small">Thesis: “Solving Nonlinear Partial Differential Equations Using the Hybrid Moth-Flame and Butterfly Metaheuristic Algorithm and Its Applications in Engineering Problems.”</p>
       <p class="small muted">Supervisor: Dr. Sajjad Rahmani · Co-supervisor: Dr. Reza Pourgholi · Advisor: Dr. Saedeh Foadian</p>
     </div>
